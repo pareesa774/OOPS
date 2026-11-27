@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+class counter{
+    public:
+    int value;
+
+    counter(){
+        value=0;
+    }
+};
+
+void increase(counter &c){
+    c.value++;
+}
+int main(){
+    counter c;
+   increase(c);
+   increase(c);
+   increase(c);
+
+   cout<<"counter value:"<<c.value<<endl;
+}
